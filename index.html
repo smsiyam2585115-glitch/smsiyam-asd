@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>পরিবেশ দূষণ | স্কুল প্রজেক্ট</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#about">পরিচিতি</a>
+      <a href="#types">প্রকার</a>
+      <a href="#solutions">সমাধান</a>
+      <a href="#quiz">কুইজ</a>
+      <a href="#team">আমাদের দল</a>
+    </nav>
+    <div class="hero">
+      <h1>পরিবেশ দূষণ</h1>
+      <p>পরিবেশ বাঁচলে আমরা বাঁচব</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>পরিবেশ দূষণ কী?</h2>
+      <p>বায়ু, পানি, মাটি ও শব্দের স্বাভাবিক অবস্থায় ক্ষতিকর পরিবর্তন হলে তাকে পরিবেশ দূষণ বলে। এতে মানুষ, প্রাণী ও গাছপালার ক্ষতি হয়।</p>
+    </section>
+
+    <section id="types">
+      <h2>দূষণের প্রকার</h2>
+      <div class="cards">
+        <article><h3>বায়ু দূষণ</h3><p><b>কারণ:</b> যানবাহন ও কারখানার ধোঁয়া, ইটভাটা।</p><p><b>ক্ষতি:</b> শ্বাসকষ্ট ও ফুসফুসের রোগ।</p></article>
+        <article><h3>পানি দূষণ</h3><p><b>কারণ:</b> কারখানার বর্জ্য ও ময়লা পানিতে ফেলা।</p><p><b>ক্ষতি:</b> ডায়রিয়া, কলেরা, মাছের মৃত্যু।</p></article>
+        <article><h3>মাটি দূষণ</h3><p><b>কারণ:</b> প্লাস্টিক ও অতিরিক্ত কীটনাশক।</p><p><b>ক্ষতি:</b> মাটির উর্বরতা কমে যায়।</p></article>
+        <article><h3>শব্দ দূষণ</h3><p><b>কারণ:</b> গাড়ির হর্ন, মাইক, নির্মাণকাজ।</p><p><b>ক্ষতি:</b> শ্রবণশক্তি কমা, ঘুমের সমস্যা।</p></article>
+      </div>
+    </section>
+
+    <section id="solutions">
+      <h2>আমরা কী করতে পারি?</h2>
+      <ul>
+        <li>বেশি করে গাছ লাগানো</li>
+        <li>নির্দিষ্ট স্থানে ময়লা ফেলা</li>
+        <li>প্লাস্টিকের ব্যাগের বদলে পাটের বা কাপড়ের ব্যাগ ব্যবহার করা</li>
+        <li>অকারণে হর্ন না বাজানো</li>
+        <li>পানি অপচয় ও দূষণ না করা</li>
+      </ul>
+    </section>
+
+    <section id="quiz">
+      <h2>ছোট্ট কুইজ</h2>
+      <form id="quiz-form">
+        <fieldset>
+          <legend>১. গাড়ির হর্ন কোন দূষণ ঘটায়?</legend>
+          <label><input type="radio" name="q1" value="0"> মাটি দূষণ</label>
+          <label><input type="radio" name="q1" value="1"> শব্দ দূষণ</label>
+        </fieldset>
+        <fieldset>
+          <legend>২. কোন ব্যাগ পরিবেশের জন্য ভালো?</legend>
+          <label><input type="radio" name="q2" value="1"> পাটের ব্যাগ</label>
+          <label><input type="radio" name="q2" value="0"> পলিথিন ব্যাগ</label>
+        </fieldset>
+        <fieldset>
+          <legend>৩. দূষিত পানি থেকে কোন রোগ হতে পারে?</legend>
+          <label><input type="radio" name="q3" value="0"> চোখে কম দেখা</label>
+          <label><input type="radio" name="q3" value="1"> ডায়রিয়া</label>
+        </fieldset>
+        <button type="submit">ফলাফল দেখো</button>
+        <p id="result" role="status"></p>
+      </form>
+    </section>
+
+    <section id="team">
+      <h2>আমাদের দল</h2>
+      <p>নাম: [তোমার নাম]<br>শ্রেণি: [শ্রেণি]<br>স্কুল: [স্কুলের নাম]</p>
+    </section>
+  </main>
+
+  <footer>স্কুল প্রজেক্ট</footer>
+  <script src="script.js"></script>
+</body>
+</html>
